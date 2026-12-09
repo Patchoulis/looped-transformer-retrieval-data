@@ -1,7 +1,7 @@
 from collections import Counter
 import json
 from pathlib import Path
-import re
+from scoring import score_answer
 
 import matplotlib.pyplot as plt
 import numpy as np
@@ -20,17 +20,11 @@ for model, expected in [("Ouro",14),("Nanbeige",5)]:
     data = pd.read_json(root/f"{model.lower()}.jsonl",lines=True)
     assert len(data)==expected*24 and not data.duplicated(["item","loops","ffn"]).any()
     for r in data.itertuples():
-        prompt=prompts[r.item]
-        gold=set(prompt["answers"])
-        decoys=set(prompt["meta"]["distractors"])
-        first=next((s for s in r.answer.splitlines() if s.strip()),"")
-        row=dict(model=model,item=r.item,A=r.loops,F=r.ffn)
-        for window, text in [("",first),("_full",r.answer)]:
-            words=set(re.findall(r"(?<![A-Za-z0-9_])[A-Za-z]{5}(?![A-Za-z0-9_])",text.upper()))
-            correct=words & gold
-            wrong=bool(words & decoys)
-            row.update({k+window:v for k,v in dict(recall=len(correct)/4, wrong=int(wrong),
-                       clean=0 if wrong else len(correct)/4, exact=int(correct==gold and not wrong)).items()})
+        first, full = score_answer(r.answer, prompts[r.item])
+        row = dict(model=model, item=r.item, A=r.loops, F=r.ffn)
+        for suffix, result in [("", first), ("_full", full)]:
+            for metric in ("recall", "wrong", "clean", "exact"):
+                row[metric + suffix] = getattr(result, metric)
         scores.append(row)
 
 df=pd.DataFrame(scores)

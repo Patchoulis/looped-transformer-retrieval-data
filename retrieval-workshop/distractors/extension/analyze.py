@@ -1,11 +1,15 @@
 """Analyze the fixed-size extension together with the original 24 paired prompts."""
 from pathlib import Path
 from collections import Counter
-import re, hashlib, json
+import hashlib, json
+import sys
 import numpy as np
 import pandas as pd
 
 ext = Path(__file__).resolve().parent
+sys.path.insert(0, str(ext.parent))
+from scoring import score_answer
+
 rows=[]
 seen=set()
 for folder,offset,n in [(ext.parent,0,24),(ext,24,168)]:
@@ -18,14 +22,16 @@ for folder,offset,n in [(ext.parent,0,24),(ext,24,168)]:
         records=[json.loads(s) for s in (folder/(model+'.jsonl')).read_text().splitlines()]
         for r in records:
             if model=='ouro' and not (r['loops']==r['ffn'] and r['loops'] in (1,4)): continue
-            i=r['item'];p=prompts[i];gold=set(p['answers']);decoys=set(p['meta']['distractors'])
-            if model=='qwen': assert r['prompt_sha256']==hashlib.sha256(p['prompt'].encode()).hexdigest()
-            line=next((s for s in r['answer'].splitlines() if s.strip()),'')
-            def extract(s):
-                words=set(re.findall(r'(?<![A-Za-z0-9_])[A-Za-z]{5}(?![A-Za-z0-9_])',s.upper()))
-                return len(words&gold),int(bool(words&decoys))
-            hit,wrong=extract(line);fh,fw=extract(r['answer'])
-            rows.append(dict(item=i+offset,model=model,passes=r.get('loops',1),rank=p['meta']['target_root_rank'],tokens=r.get('tokens',514),target_names=hit,wrong_chain=wrong,full_names=fh,full_wrong=fw,score=hit*(1-wrong)/4))
+            i = r["item"]
+            prompt = prompts[i]
+            if model == "qwen":
+                assert r["prompt_sha256"] == hashlib.sha256(prompt["prompt"].encode()).hexdigest()
+            first, full = score_answer(r["answer"], prompt)
+            rows.append(dict(item=i + offset, model=model, passes=r.get("loops", 1),
+                             rank=prompt["meta"]["target_root_rank"], tokens=r.get("tokens", 514),
+                             target_names=first.target_names, wrong_chain=first.wrong,
+                             full_names=full.target_names, full_wrong=full.wrong,
+                             score=float(first.clean)))
 data=pd.DataFrame(rows).sort_values(['model','passes','item'])
 assert len(data)==576 and not data.duplicated(['model','passes','item']).any()
 data.to_csv(ext/'expanded-scores.csv',index=False)

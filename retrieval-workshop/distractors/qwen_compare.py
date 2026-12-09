@@ -1,6 +1,7 @@
 from pathlib import Path
 from collections import Counter
-import hashlib,json,re
+import hashlib,json
+from scoring import score_answer
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -9,15 +10,10 @@ prompts=json.loads((root/'prompts.json').read_text())
 qwen=[json.loads(s) for s in (root/'qwen.jsonl').read_text().splitlines()]
 ouro=[json.loads(s) for s in (root/'ouro.jsonl').read_text().splitlines()]
 metrics=['clean','recall','wrong','exact','clean_full']
-def score(answer,p):
-    gold=set(p['answers'])
-    decoys=set(p['meta']['distractors'])
-    def window(text):
-        words=set(re.findall(r'(?<![A-Za-z0-9_])[A-Za-z]{5}(?![A-Za-z0-9_])',text.upper()))
-        wrong=bool(words & decoys)
-        recall=len(words&gold)/len(gold)
-        return [0 if wrong else recall,recall,int(wrong),int(recall==1 and not wrong)]
-    return window(next((s for s in answer.splitlines() if s.strip()),''))+window(answer)[:1]
+def score(answer, prompt):
+    first, full = score_answer(answer, prompt)
+    return [first.clean, first.recall, first.wrong, first.exact, full.clean]
+
 ranks=np.array([p['meta']['target_root_rank'] for p in prompts])
 rng=np.random.default_rng(980342)
 draw=np.concatenate([rng.choice(np.where(ranks==k)[0],(20000,8)) for k in [1,2,3]],axis=1)
