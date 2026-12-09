@@ -26,3 +26,6 @@ Run python experiment-audit/verify-original.py to reproduce the 189 paired compa
 
 ## Companion inference environment
 torch 2.14.1+cu130, transformers 4.57.1, accelerate 1.16.0, bitsandbytes 0.50.2, numpy 2.5.5, pandas 3.1.1, scipy 1.18.1, matplotlib 3.11.2. Hardware and kernel choices can affect greedy decoding. The saved outputs let you recompute the exact reported scores regardless of GPU.
+
+## Comparing the experiments on shared target chains
+Run `python retrieval-workshop/matched_tasks.py` from the repository root. This retrospective comparison applies the original first-line target recall rule to both tasks. Each contrast pairs the same target chains across conditions. The script produces matched-task-scores.csv and matched-task-contrasts.csv. The three interaction tests use Holm correction. This addition is available in the repository and its commit source archive.
