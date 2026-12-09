@@ -29,3 +29,5 @@ torch 2.14.1+cu130, transformers 4.57.1, accelerate 1.16.0, bitsandbytes 0.50.2,
 
 ## Comparing the experiments on shared target chains
 Run `python retrieval-workshop/matched_tasks.py` from the repository root. This retrospective comparison applies the original first-line target recall rule to both tasks. Each contrast pairs the same target chains across conditions. The script produces matched-task-scores.csv and matched-task-contrasts.csv. The three interaction tests use Holm correction. This addition is available in the repository and its commit source archive.
+## Multi-hop reading on HotpotQA
+[Experiment data and reproduction instructions](retrieval-workshop/hotpot/README.md) are provided separately for the 13 complete LongBench HotpotQA prompts in the original length range. The earlier synthetic distractor-chain results remain available as historical data.
