@@ -1,0 +1,314 @@
+[
+  {
+    "prompt": " . . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. VAR XKYED = 9598252. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. VAR FZUCA = VAR XKYED. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. VAR NAYVL = VAR FZUCA. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. VAR FVLJL = VAR NAYVL. Here we go. There and back again. The grass is green. The sky is blue.\n\nQuestion: Find all variables that are assigned the value 9598252 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 9598252, they are:",
+    "answers": [
+      "XKYED",
+      "FZUCA",
+      "NAYVL",
+      "FVLJL"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": " . . . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. VAR JYMXY = 2917649. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. VAR SZMAF = VAR JYMXY. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. VAR GZSMK = VAR SZMAF. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. VAR XEKMT = VAR GZSMK. Here we go. There and back again. The grass is green. The sky is blue.\n\nQuestion: Find all variables that are assigned the value 2917649 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 2917649, they are:",
+    "answers": [
+      "JYMXY",
+      "SZMAF",
+      "GZSMK",
+      "XEKMT"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": " . . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. VAR FSEVE = 9692072. The grass is green. VAR RFZAJ = VAR FSEVE. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. VAR NRSKN = VAR RFZAJ. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. VAR ZCPEN = VAR NRSKN. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here\n\nQuestion: Find all variables that are assigned the value 9692072 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 9692072, they are:",
+    "answers": [
+      "FSEVE",
+      "RFZAJ",
+      "NRSKN",
+      "ZCPEN"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": " . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. VAR CLQDA = 7181784. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. VAR AMHVZ = VAR CLQDA. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. VAR SRMXV = VAR AMHVZ. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. VAR KMJXP = VAR SRMXV. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here\n\nQuestion: Find all variables that are assigned the value 7181784 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 7181784, they are:",
+    "answers": [
+      "CLQDA",
+      "AMHVZ",
+      "SRMXV",
+      "KMJXP"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": " . . . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. VAR SPBVG = 3285988. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. VAR MDFBP = VAR SPBVG. VAR EFMDF = VAR MDFBP. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. VAR TYRTT = VAR EFMDF. There and back again. The grass is green. The sky is blue. The sun is yellow. Here\n\nQuestion: Find all variables that are assigned the value 3285988 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 3285988, they are:",
+    "answers": [
+      "SPBVG",
+      "MDFBP",
+      "EFMDF",
+      "TYRTT"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": " . . . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. VAR SRGWT = 2114768. Here we go. VAR LRRTK = VAR SRGWT. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. VAR UCTHA = VAR LRRTK. VAR RSVSM = VAR UCTHA. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here\n\nQuestion: Find all variables that are assigned the value 2114768 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 2114768, they are:",
+    "answers": [
+      "SRGWT",
+      "LRRTK",
+      "UCTHA",
+      "RSVSM"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": " . . . . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. VAR FKBBU = 2118119. The sky is blue. VAR UDZGU = VAR FKBBU. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. VAR RBGYK = VAR UDZGU. The grass is green. The sky is blue. VAR JRLEE = VAR RBGYK. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue.\n\nQuestion: Find all variables that are assigned the value 2118119 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 2118119, they are:",
+    "answers": [
+      "FKBBU",
+      "UDZGU",
+      "RBGYK",
+      "JRLEE"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": " . . . . . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. VAR PJXBX = 6244371. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. VAR UVARG = VAR PJXBX. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. VAR HCGZJ = VAR SMBJP. VAR SMBJP = VAR UVARG. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue.\n\nQuestion: Find all variables that are assigned the value 6244371 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 6244371, they are:",
+    "answers": [
+      "PJXBX",
+      "UVARG",
+      "SMBJP",
+      "HCGZJ"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": " . . . . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. VAR WXACS = 3900316. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. VAR PFEVA = VAR WXACS. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. VAR TECDY = VAR PFEVA. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. VAR FBFFE = VAR TECDY. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here\n\nQuestion: Find all variables that are assigned the value 3900316 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 3900316, they are:",
+    "answers": [
+      "WXACS",
+      "PFEVA",
+      "TECDY",
+      "FBFFE"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": " . . . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. VAR HTSYJ = 0651273. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. VAR BXMRF = VAR HTSYJ. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. VAR ARZVJ = VAR BXMRF. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. VAR LNGAK = VAR ARZVJ. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue.\n\nQuestion: Find all variables that are assigned the value 0651273 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 0651273, they are:",
+    "answers": [
+      "HTSYJ",
+      "BXMRF",
+      "ARZVJ",
+      "LNGAK"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": "Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. VAR XSZQF = 0171737. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. VAR CWJYF = VAR XSZQF. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. VAR UYBSV = VAR CWJYF. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. VAR KCZNJ = VAR UYBSV. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue.\n\nQuestion: Find all variables that are assigned the value 0171737 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 0171737, they are:",
+    "answers": [
+      "XSZQF",
+      "CWJYF",
+      "UYBSV",
+      "KCZNJ"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": " . . . . . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. VAR MUVJD = 4630606. Here we go. There and back again. The grass is green. The sky is blue. VAR GQFXQ = VAR MUVJD. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. VAR DMRBG = VAR GQFXQ. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. VAR AVEKC = VAR DMRBG. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue.\n\nQuestion: Find all variables that are assigned the value 4630606 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 4630606, they are:",
+    "answers": [
+      "MUVJD",
+      "GQFXQ",
+      "DMRBG",
+      "AVEKC"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": " . . . . . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nVAR ELUYH = 0764458. The grass is green. The sky is blue. VAR CMJUM = VAR ELUYH. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. VAR RRFBK = VAR CMJUM. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. VAR JXSWY = VAR RRFBK. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue.\n\nQuestion: Find all variables that are assigned the value 0764458 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 0764458, they are:",
+    "answers": [
+      "ELUYH",
+      "CMJUM",
+      "RRFBK",
+      "JXSWY"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": " . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. VAR SWXSV = 4809468. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. VAR BCAFB = VAR SWXSV. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. VAR JJAZL = VAR BCAFB. VAR TQCDJ = VAR JJAZL. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here\n\nQuestion: Find all variables that are assigned the value 4809468 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 4809468, they are:",
+    "answers": [
+      "SWXSV",
+      "BCAFB",
+      "JJAZL",
+      "TQCDJ"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": " . . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. VAR LXKST = 1691471. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. VAR BENHM = VAR LXKST. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. VAR PXKXA = VAR BENHM. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. VAR MHHVV = VAR PXKXA. There and back again. The grass is green. The sky is blue.\n\nQuestion: Find all variables that are assigned the value 1691471 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 1691471, they are:",
+    "answers": [
+      "LXKST",
+      "BENHM",
+      "PXKXA",
+      "MHHVV"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": " . . . . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. VAR RNRFU = 0524774. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. VAR CDNJG = VAR RNRFU. The sky is blue. The sun is yellow. VAR KHGWR = VAR CDNJG. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. VAR NKCSH = VAR KHGWR. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue.\n\nQuestion: Find all variables that are assigned the value 0524774 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 0524774, they are:",
+    "answers": [
+      "RNRFU",
+      "CDNJG",
+      "KHGWR",
+      "NKCSH"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": " . . . . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. VAR NBARE = 4682887. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. VAR NFRFN = VAR NBARE. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. VAR BUQBD = VAR NFRFN. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. VAR CPHVU = VAR BUQBD. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here\n\nQuestion: Find all variables that are assigned the value 4682887 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 4682887, they are:",
+    "answers": [
+      "NBARE",
+      "NFRFN",
+      "BUQBD",
+      "CPHVU"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": " . . . . . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. VAR BZEZS = 5082499. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. VAR LKCDE = VAR BZEZS. The grass is green. VAR QDTKG = VAR LKCDE. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. VAR DZYKE = VAR QDTKG. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue.\n\nQuestion: Find all variables that are assigned the value 5082499 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 5082499, they are:",
+    "answers": [
+      "BZEZS",
+      "LKCDE",
+      "QDTKG",
+      "DZYKE"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": " . . . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. VAR KPHXD = 1768065. The sky is blue. The sun is yellow. VAR XZUYE = VAR KPHXD. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. VAR NVTBD = VAR XZUYE. The grass is green. The sky is blue. The sun is yellow. VAR FFYEG = VAR NVTBD. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue.\n\nQuestion: Find all variables that are assigned the value 1768065 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 1768065, they are:",
+    "answers": [
+      "KPHXD",
+      "XZUYE",
+      "NVTBD",
+      "FFYEG"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": " . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. VAR RXKLF = 0553264. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. VAR JFWUU = VAR XKEWZ. VAR XKEWZ = VAR RXKLF. The sun is yellow. Here we go. There and back again. VAR RQNTK = VAR JFWUU. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue.\n\nQuestion: Find all variables that are assigned the value 0553264 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 0553264, they are:",
+    "answers": [
+      "RXKLF",
+      "XKEWZ",
+      "JFWUU",
+      "RQNTK"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": " . . . . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. VAR YKHTV = 0734672. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. VAR FZWGM = VAR YKHTV. VAR TWBGR = VAR FZWGM. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. VAR LYZUJ = VAR TWBGR. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue.\n\nQuestion: Find all variables that are assigned the value 0734672 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 0734672, they are:",
+    "answers": [
+      "YKHTV",
+      "FZWGM",
+      "TWBGR",
+      "LYZUJ"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": " . . . . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. Here we go. VAR KHWSE = 7332664. There and back again. The grass is green. VAR SCHRK = VAR KHWSE. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. VAR PMQKX = VAR SCHRK. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. VAR FLKNN = VAR PMQKX. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue.\n\nQuestion: Find all variables that are assigned the value 7332664 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 7332664, they are:",
+    "answers": [
+      "KHWSE",
+      "SCHRK",
+      "PMQKX",
+      "FLKNN"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": " . . Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. VAR FTHCF = 5844238. The sun is yellow. VAR ZRHSW = VAR FTHCF. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. VAR NEDTT = VAR ZRHSW. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. VAR XKEQN = VAR NEDTT. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here\n\nQuestion: Find all variables that are assigned the value 5844238 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 5844238, they are:",
+    "answers": [
+      "FTHCF",
+      "ZRHSW",
+      "NEDTT",
+      "XKEQN"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  },
+  {
+    "prompt": "Memorize and track the chain(s) of variable assignment hidden in the following text.\n\nThe grass is green. The sky is blue. The sun is yellow. VAR UXGBJ = 6408649. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. VAR LNMTU = VAR UXGBJ. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. VAR UZVRH = VAR LNMTU. Here we go. VAR WAJSC = VAR UZVRH. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again. The grass is green. The sky is blue. The sun is yellow. Here\n\nQuestion: Find all variables that are assigned the value 6408649 in the text above.\nAnswer: According to the chain(s) of variable assignment in the text above, 4 variables are assigned the value 6408649, they are:",
+    "answers": [
+      "UXGBJ",
+      "LNMTU",
+      "UZVRH",
+      "WAJSC"
+    ],
+    "meta": {
+      "task": "vt",
+      "hops": 4
+    }
+  }
+]
